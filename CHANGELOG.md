@@ -1,5 +1,13 @@
 # Changelog
 
+## 47.0
+
+Update banner appears live while the app is open.
+
+## 46.0
+
+Faster update check.
+
 ## 45.0
 
 Glass theme: picture restored.
@@ -7,5 +15,5 @@ Glass theme: picture restored.
 ## 44.0
 
 - In-app update notice that checks this repository for a newer version.
-- Glass theme in day and night modes.
-- Simplified About page.
+- - Glass theme in day and night modes.
+  - - Simplified About page.
