@@ -1,5 +1,9 @@
 # Changelog
 
+## 49.0
+
+إصلاح ظهور بانر التحديث وتحسين الشكل.
+
 ## 48.0
 
 Update downloads inside the app.
