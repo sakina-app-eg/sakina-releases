@@ -1,5 +1,9 @@
 # Changelog
 
+## 61.0
+
+كل الأذكار بصوت الرجل (نفس صوت الفيديوهات) بدل صوت الموبايل، وإصلاحات صغيرة.
+
 ## 59.0
 
 إضافة الأيقونات الناقصة (جديد، تحدّي الآيات) وإصلاح الأذكار الصوتية، وصدقة جارية على روح أبي الغالي رحمه الله عليه.
@@ -42,16 +46,4 @@
 
 ## 48.0
 
-Update downloads inside the app.
-
-## 47.0
-
-Update banner appears live while the app is open.
-
-## 46.0
-
-Faster update check.
-
-## 45.0
-
-Glass theme
+Update downloads
