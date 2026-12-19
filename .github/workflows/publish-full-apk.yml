@@ -1,0 +1,72 @@
+name: Publish full APK to gh-pages
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to publish, for example v113
+        required: true
+        type: string
+      sha256:
+        description: Expected sha256 of the joined APK
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: src
+
+      - name: Download the parts and join them
+        env:
+          TAG: ${{ inputs.tag }}
+          EXPECTED_SHA: ${{ inputs.sha256 }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p work/full
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.part*' --dir work/parts
+          ls -l work/parts
+          cat $(ls work/parts/*.part* | sort) > work/full/sakina-latest.apk
+          SIZE=$(stat -c %s work/full/sakina-latest.apk)
+          ACTUAL=$(sha256sum work/full/sakina-latest.apk | cut -d' ' -f1)
+          echo "joined size: $SIZE bytes"
+          echo "joined sha256: $ACTUAL"
+          echo "expected sha256: $EXPECTED_SHA"
+          if [ "$ACTUAL" != "$EXPECTED_SHA" ]; then
+            echo "::error::sha256 mismatch, refusing to publish"
+            exit 1
+          fi
+
+      - name: Publish gh-pages as a single commit
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          cp src/index.md src/README.md work/
+          cd work
+          git init -b gh-pages
+          git config user.name "sakina-release-bot"
+          git config user.email "sakina-release-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish full APK for $TAG"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
+          git log --oneline
+
+      - name: Attach the joined APK to the release as sakina.apk
+        env:
+          TAG: ${{ inputs.tag }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cp work/full/sakina-latest.apk work/sakina.apk
+          gh release upload "$TAG" work/sakina.apk --clobber --repo "$GITHUB_REPOSITORY"
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | "\(.name) \(.size)"'
