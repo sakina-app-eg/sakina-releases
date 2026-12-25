@@ -1,28 +1,28 @@
 {
- "versionCode": 115,
- "versionName": "115.0",
- "sha256": "248b9389623b4eaa37df783d6e31a26a87fab1068eb9dcf96849bd4e1211d8cc",
+ "versionCode": 116,
+ "versionName": "116.0",
+ "sha256": "bc6b040d885b37fda41a6919722f19c58876476ff77c3f6a0e65d64a4dd026e1",
  "url": "https://sakina-app-eg.github.io/sakina-releases/full/sakina-latest.apk",
  "parts": [
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v115/sakina-v115.apk.part01",
-   "sha256": "453120e951a1cf62f35202dbca1ad52dc35fb16d437e3041574db8dc429a25d2",
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part01",
+   "sha256": "4d31563dd67cc03d18fc26296a46eba67ce25cc47ef7832bb80b1f6de001c21d",
    "size": 12004495
   },
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v115/sakina-v115.apk.part02",
-   "sha256": "3aab85ef39ae31101fe7e4610b5b9431c859bd273258d866cbb0fafaab6e7094",
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part02",
+   "sha256": "280ab9add5f1715f3e0dd0d85b8cfc3e7c29d9800901c3a30be4bf4663903753",
    "size": 12004495
   },
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v115/sakina-v115.apk.part03",
-   "sha256": "f582d9c03650bc518bc568110d9f2dd31fd9a8ae151b472d63d150cca9330eb5",
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part03",
+   "sha256": "29edd65f30ae7b23c80616abd23b4298109914fa51fce39f26fe39328bcbe191",
    "size": 12004495
   },
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v115/sakina-v115.apk.part04",
-   "sha256": "86e5c72ae41292fe436620fed6216ed00980790002c64b67db5d4bd7c597246c",
-   "size": 6800325
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part04",
+   "sha256": "c721a2d03e77ec92fba1e7d7d8ab8436fdc678295adff4170ae39a9333819101",
+   "size": 7272065
   }
  ],
  "notes": ""
