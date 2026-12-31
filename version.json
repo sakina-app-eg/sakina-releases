@@ -1,28 +1,273 @@
 {
- "versionCode": 116,
- "versionName": "116.0",
- "sha256": "bc6b040d885b37fda41a6919722f19c58876476ff77c3f6a0e65d64a4dd026e1",
+ "versionCode": 118,
+ "versionName": "118.0",
+ "sha256": "61bd2c5677474298f11e0603b15f61899854ae3926a4cacb1a396278078bcd82",
  "url": "https://sakina-app-eg.github.io/sakina-releases/full/sakina-latest.apk",
  "parts": [
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part01",
-   "sha256": "4d31563dd67cc03d18fc26296a46eba67ce25cc47ef7832bb80b1f6de001c21d",
-   "size": 12004495
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part01",
+   "sha256": "1c6990b595dfcb9bc9f4cd99ef649e9300d2143ae052510ea1726d607a785fee",
+   "size": 1000000
   },
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part02",
-   "sha256": "280ab9add5f1715f3e0dd0d85b8cfc3e7c29d9800901c3a30be4bf4663903753",
-   "size": 12004495
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part02",
+   "sha256": "514f20fb325e1034935635b31fb8531a4a6e2dd9cf1316d0bb6ddcffa58dffc4",
+   "size": 1000000
   },
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part03",
-   "sha256": "29edd65f30ae7b23c80616abd23b4298109914fa51fce39f26fe39328bcbe191",
-   "size": 12004495
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part03",
+   "sha256": "29e2a0341e5d483223b83acabee0c92c8439f1604ceb4417f7d46379b01c84b2",
+   "size": 1000000
   },
   {
-   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v116/sakina-v116.apk.part04",
-   "sha256": "c721a2d03e77ec92fba1e7d7d8ab8436fdc678295adff4170ae39a9333819101",
-   "size": 7272065
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part04",
+   "sha256": "d7d9485bb187f5a08731838d305d7eae3c86cdbf946a20fb63c2bb236635e3f5",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part05",
+   "sha256": "29a023a4abd8f946bbf8224690340a41e2d48921e922ef2b197818d93e155337",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part06",
+   "sha256": "3b12cd782987d83679b0eef5788892d23a97c7411f7212d30804546d057f8696",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part07",
+   "sha256": "ec73cf55354813e597f438b6aaac50a140532b929c969018cd8696c4c9c1fd43",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part08",
+   "sha256": "b087af3e791623a584c28e01e7e32ce56161df0f100ebb93bcdd336b614495e0",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part09",
+   "sha256": "cb6bc4a143c23e5e4d17ba270746ca973f2a0cef06cc9b08b725aa646d568df1",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part10",
+   "sha256": "e9f4b5f270140b4fa582838f47d57da152715743d34052691b440cf3c1295fd9",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part11",
+   "sha256": "36350097fe4d20a2a9a5b7f9c9bc96ff8544622b12686c3305bd9a9ec00b98ab",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part12",
+   "sha256": "f141812b11f6f26b508b484ceb7fef28fed633437f2326c191155c4befdbfc22",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part13",
+   "sha256": "e02bd5a487d695453000c14e79d8e181469e99c385cd4ff485cdab13a1292ff2",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part14",
+   "sha256": "b2daa58c79a4f3f6281a9f64fa2b1d4ecf4f2830bdd7e83b57842bee524e335b",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part15",
+   "sha256": "d0d567985928e3009cb8292152d5c1bb057b00b9583063d34b22ded0e2446966",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part16",
+   "sha256": "57a70b6cf09a584823063d0f854f2a987a5b41c103434938412bd7e8430c1c86",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part17",
+   "sha256": "ad564470bab358431990c4709feeef85d38c08ef197569a490fa9300d2a94625",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part18",
+   "sha256": "900ccff1cf836ab26eaa8a8921c07fd601a3e01aa116812bd7d13045a3e8839e",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part19",
+   "sha256": "fbd1fe48631599a546419630acec95c4a611f41ead157ecbe3092da569bae926",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part20",
+   "sha256": "1da020b7e97289552c0fc9661f196092edeb0c3911712e10557ff0db741d85c0",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part21",
+   "sha256": "98f199b72771e5c597e76e038d645c33ce2ff3882e1ed68b0f12abe178aa6816",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part22",
+   "sha256": "edde020ab6cbf1112cc047e90c22a22c1ff509d5783cbe9b1958ca9bd5778ab7",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part23",
+   "sha256": "78fba4eff5bcd5f2bb6c112129e98fcbe55e0fcb773b13443ae7b2f6e16f739f",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part24",
+   "sha256": "a1f5c8c74374d6d4b86c2f889849b9d9bec07b247718db2932120dd8f4cd765a",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part25",
+   "sha256": "3d3896404e62e8b8bf41870aeaeeb1fbdf663c033d719453f58bfde8fdffaa95",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part26",
+   "sha256": "abcd031dfe91aec206a35613ac286ed8faaa160d8366e93621ccb626fdd4cb2a",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part27",
+   "sha256": "67953e099ca9ef45f9e8edfd045e3de6aad6163564b6d86bf4b6c03195cfef84",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part28",
+   "sha256": "0138bf9ae9ddc2c719029f005260b51d96da6f336d5084b86595cb3c85331420",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part29",
+   "sha256": "de819cd8dc0b0c1cf53d47bd81cfedf3ee01a6fff47a029c84e437dbbf8195b7",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part30",
+   "sha256": "e5588e96566671fe93dc4b6fe54d64dad12c6eef3f6ed2034873e2f731664e57",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part31",
+   "sha256": "98e396786d6e0af14f66f918e1a02567046825a86b22fc03717e83b5e68b5e52",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part32",
+   "sha256": "bf712a5000e9639c26b54df2ac33a17688ca494a8e8ad5c8c90948275c84074b",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part33",
+   "sha256": "f2d3fe60f0d1bf718c794f802b0c15f5444fbc326b800ddc31a27bac72c3311e",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part34",
+   "sha256": "f8223ec2b79b1a1bff33a2a98153e55795f66439e0d3b75b132c6632d6c92b6c",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part35",
+   "sha256": "6670049f6901aee5a925c85df5f139c1fa06508423647123cf279336edca6389",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part36",
+   "sha256": "5cc362c168832de3e821722c5084ff200b560ebec91601a7cda1be01856ba29e",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part37",
+   "sha256": "c151f1e6dd883206163074e850489ede3a3337c5f010754f62d28c32c83a5253",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part38",
+   "sha256": "6bd83d42ff44cf0bb42491cffbd53d30a0abe0126e78446414eed0bb0740d2f1",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part39",
+   "sha256": "bd090227bdd90ed873a4df604e224848bb129f7089f15856ed010821b2fcf082",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part40",
+   "sha256": "985b3963e801e952d87b4899fd885f3cf146a042c1b28ff845eacd710d29a05a",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part41",
+   "sha256": "0fb3d044d5558af6b9a75d6be927a41f23ae1764a6f13a867af021e2584a5e35",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part42",
+   "sha256": "d74ba821811d9bc085be9d3099cab4072c8b833a1c6c4f1ab589e06e38f50f39",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part43",
+   "sha256": "4bf8d071ba3facd7f83bb5c921c9bba56984e64eb9cacd1eb2ec843b67e8643e",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part44",
+   "sha256": "4664f6b893e7f272a19ffc5b6bfbd42b0fd7bca5549d2414a642e4459fbf8a74",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part45",
+   "sha256": "1edafbccab5943088aa6c39c4b29abf6e7edd1086f41067962f97f64c4c3eba5",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part46",
+   "sha256": "dbd0df4809c8dedf7b28a2c66b567b923a4d588905476dd6c3116f57ea6f5e9d",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part47",
+   "sha256": "d8719a99b520f4bbd49941eef0e4d5ded996dd02e1a40b468f6abea45fb31218",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part48",
+   "sha256": "37e98023ce599e01c3f0fd10b9ac964c49ec7ec31eed9f80f027db4980a7adb0",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part49",
+   "sha256": "8aec0e3dec3c468375e50da6d0cc8d5132b0ecc9350bb6c3ecffe0976c499d68",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part50",
+   "sha256": "65118d484201ec8a8a9b336cf693f61e1afc5717579106fce115799eb970c2b4",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part51",
+   "sha256": "0b050a31f579fd102f9c0c215e0623a2bde42decf2e62e2ef19094ab099e8c5f",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part52",
+   "sha256": "767451ddff3d9b7bfe01164109b5fdd2834a8a45147108f464bd3d53f43f762b",
+   "size": 1000000
+  },
+  {
+   "url": "https://github.com/sakina-app-eg/sakina-releases/releases/download/v118/sakina-v118.apk.part53",
+   "sha256": "d07a6e88cd167a59c1c4de3d3cccd728c2da814bb1add57d5e6d7ed1b511f0c0",
+   "size": 663649
   }
  ],
  "notes": ""
